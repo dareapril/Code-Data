@@ -1,6 +1,7 @@
 ## Table of Contents
-- [Directory Structure](#directory Structure)
-- [Data preprocessing](#data preprocessing)
+
+- [Directory Structure](#directory-structure)
+- [Data preprocessing](#data-preprocessing)
 - [Code](#code)
 - [Reproducing Research Results](#reproducing-research-results)
 
